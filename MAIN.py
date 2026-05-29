@@ -1,5 +1,5 @@
 
-# print(" basic greedy ATM MACHINE  case distribusion program\n it is taking more number of line but the time ,space complexity = o(1)")
+# print(" basic greedy ATM MACHINE  case distribusion program\n it is taking more number of line but the time complexity= 0(1),space complexity = o(1)")
 def Num_notes(n):
     if n<=0 or  n>100000:
       print("Please Enter Valid Input above 0 and <1,00,000")
